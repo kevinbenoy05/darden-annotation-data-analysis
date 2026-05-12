@@ -219,12 +219,3 @@ This writes `control_review_sanity_check.csv` via `get_results_csv()`.
 | `review_metrics.csv` | `analyzer.get_metrics_speadsheet()` |
 | `review_msa.csv` | `analyzer.get_msa_spreadsheet()` |
 
----
-
-## Troubleshooting
-
-- **`FileNotFoundError` on CSV or JSON:** Run commands from the repo root, or edit paths in the relevant module.
-- **`KeyError` for a review ID in `analyzer.get_full_msa`:** That ID must exist in `reviews_lookup_new.json`. Use `get_msa_spreadsheet()` logic for `control`, which uses embedded text.
-- **Empty outputs:** Confirm `AnnotationResults*` cells contain valid JSON with a non-empty `annotator_1` list, and that `Status` is not excluding real responses.
-
-If you want POSIX-friendly paths everywhere, consider standardizing on `pathlib.Path("data") / "data.csv"` in a follow-up change.
