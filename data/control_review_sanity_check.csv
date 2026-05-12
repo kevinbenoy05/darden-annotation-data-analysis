@@ -1,0 +1,62 @@
+response_id,actual_annotation,set_f1_score
+R_6q8OPurYtyRn52E,Variety of drink menu | Atmosphere,0
+R_58JJPD8wjsbkRXz,Price,0.2222
+R_1XgKtaipf4OzQRz,Parking options,0.2222
+R_3AYlw70S4w7sDSF,Cleanliness/sanitary condition,0.2222
+R_1H99I6eJgCFgupX,Atmosphere | Food accommodation/customization | Customer service (including promptness) | Location,0.3333
+R_1qOrRbFiBQbnuBq,Quality of food | Cleanliness/sanitary condition | Quality of food,0.3636
+R_3fpKbieX0zb43g7,Location | Atmosphere | Healthiness | Quality of food | Price,0.4615
+R_7Pb57gb6bNTYXa2,Location | Customer service (including promptness) | Food accommodation/customization | Food accommodation/customization | Price,0.4615
+R_31jVpE1Rl78FoWe,Cleanliness/sanitary condition | Quality of food | Price,0.5455
+R_5zSeEEBMGfPvGk1,Parking options | Reservation system | Customer service (including promptness) | Cleanliness/sanitary condition | Cleanliness/sanitary condition | Cleanliness/sanitary condition | Quality of food | Family friendliness | Price,0.5882
+R_1378iwvS2OY4CdS,Location | Customer service (including promptness) | Atmosphere | Quality of food | Price,0.6154
+R_6KkWGd1SNQb5XtL,Location | Reservation system | Restaurant size/space | Customer service (including promptness) | Cleanliness/sanitary condition | Healthiness | Variety of food menu | Price,0.625
+R_3LheYqZTKZ8YeoM,Location | Parking options | Cleanliness/sanitary condition | Variety of food menu,0.6667
+R_5BAIyMQegls4ucN,Location | Parking options | Reservation system | Time to get seated | Cleanliness/sanitary condition | Healthiness | Variety of food menu,0.6667
+R_1EWLDAxrthsImtb,Location | Parking options | Customer service (including promptness) | Cleanliness/sanitary condition,0.6667
+R_6fBsj6B1PK49FPk,Location | Location | Parking options | Customer service (including promptness) | Customer service (including promptness) | Atmosphere | Cleanliness/sanitary condition | Cleanliness/sanitary condition | Quality of food | Quality of food | Variety of food menu | Price,0.7
+R_5mOVuUq7IQwnr1Z,Location | Parking options | Customer service (including promptness) | Cleanliness/sanitary condition | Cleanliness/sanitary condition | Quality of food | Food accommodation/customization | Type of cuisine | Price,0.7059
+R_3vdMLvVZtsZhCRg,Location | Parking options | Customer service (including promptness) | Atmosphere | Quality of food | Price,0.7143
+R_1rhYwrdmfzJDjnE,Location | Location | Parking options | Time to get seated | Customer service (including promptness) | Customer service (including promptness) | Reservation system | Cleanliness/sanitary condition | Atmosphere | Healthiness | Quality of food | Variety of food menu | Price,0.7619
+R_1d4CDCqnDtFCfdo,Location | Location | Parking options | Reservation system | Seating options | Customer service (including promptness) | Customer service (including promptness) | Cleanliness/sanitary condition | Quality of food | Variety of food menu | Time to get seated | Parking options | Price,0.7619
+R_7rdeyf3stHeyzvT,Location | Parking options | Cleanliness/sanitary condition | Quality of food | Price,0.7692
+R_6R95UeHmg8Dj4tN,Location | Location | Parking options | Customer service (including promptness) | Customer service (including promptness) | Cleanliness/sanitary condition | Quality of food | Variety of food menu | Price | Location,0.7778
+R_5dYNEGIaEw5j4Zd,Location | Parking options | Parking options | Reservation system | Time to get seated | Customer service (including promptness) | Cleanliness/sanitary condition | Cleanliness/sanitary condition | Variety of food menu | Price,0.7778
+R_3CVJFACCQM6v2mx,Location | Location | Parking options | Customer service (including promptness) | Customer service (including promptness) | Cleanliness/sanitary condition | Cleanliness/sanitary condition | Quality of food | Variety of food menu | Price,0.7778
+R_6ssIZQlJGOH6p5Y,Location | Location | Parking options | Reservation system | Customer service (including promptness) | Customer service (including promptness) | Cleanliness/sanitary condition | Quality of food | Variety of food menu | Price,0.7778
+R_136HYud64BVlhVT,Reservation system | Customer service (including promptness) | Cleanliness/sanitary condition | Quality of food | Variety of food menu | Price | Parking options,0.8
+R_5lsjZ7WbT19Ubmx,Location | Parking options | Customer service (including promptness) | Customer service (including promptness) | Cleanliness/sanitary condition | Quality of food | Price,0.8
+R_7A1EVwB7vXli57H,Location | Parking options | Seating options | Customer service (including promptness) | Cleanliness/sanitary condition | Variety of food menu | Quality of food,0.8
+R_61Bjfl6um5u7IU4,Location | Location | Parking options | Reservation system | Customer service (including promptness) | Cleanliness/sanitary condition | Quality of food | Variety of food menu | Price,0.8235
+R_6l9x1YiwQfBJ6qB,Location | Parking options | Seating options | Cleanliness/sanitary condition | Customer service (including promptness) | Quality of food | Variety of food menu | Price | Quality of food,0.8235
+R_61Emfe3fiegwsb7,Location | Parking options | Customer service (including promptness) | Customer service (including promptness) | Cleanliness/sanitary condition | Cleanliness/sanitary condition | Quality of food | Variety of food menu | Price,0.8235
+R_5Ra0nwgQGtzh3oT,Location | Parking options | Customer service (including promptness) | Customer service (including promptness) | Cleanliness/sanitary condition | Quality of food | Price | Variety of food menu,0.875
+R_8kk7aa9XcGdaIM6,Location | Parking options | Customer service (including promptness) | Cleanliness/sanitary condition | Cleanliness/sanitary condition | Quality of food | Variety of food menu | Price,0.875
+R_3SCEUK5GcBw2hFN,Location | Parking options | Customer service (including promptness) | Atmosphere | Cleanliness/sanitary condition | Quality of food | Variety of food menu | Price,0.875
+R_1QnVjVyAw62xv1d,Location | Parking options | Customer service (including promptness) | Cleanliness/sanitary condition | Cleanliness/sanitary condition | Quality of food | Variety of food menu | Price,0.875
+R_7RfFVLj0c40nKcX,Location | Parking options | Customer service (including promptness) | Customer service (including promptness) | Cleanliness/sanitary condition | Quality of food | Variety of food menu | Price,0.875
+R_5M5nn41jNlcFzG0,Location | Parking options | Reservation system | Customer service (including promptness) | Cleanliness/sanitary condition | Quality of food | Variety of food menu | Price,0.875
+R_6sZ5GHbd46uhz5I,Location | Parking options | Reservation system | Customer service (including promptness) | Cleanliness/sanitary condition | Quality of food | Variety of food menu | Price,0.875
+R_1KOMxbk9URtQUQ2,Location | Parking options | Customer service (including promptness) | Cleanliness/sanitary condition | Atmosphere | Quality of food | Variety of food menu | Price,0.875
+R_6OZ9ObHRmlWfJab,Location | Location | Parking options | Customer service (including promptness) | Cleanliness/sanitary condition | Quality of food | Variety of food menu | Price,0.875
+R_3PRZGDmBo7akki4,Cleanliness/sanitary condition | Price | Quality of food | Location | Parking options | Reservation system | Customer service (including promptness) | Variety of food menu | Time to get seated | Atmosphere,0.8889
+R_7j6YWsySTcqIg7g,Location | Parking options | Reservation system | Customer service (including promptness) | Customer service (including promptness) | Time to get seated | Cleanliness/sanitary condition | Quality of food | Variety of food menu | Price,0.8889
+R_3WZhiFNbAkOlOSZ,Location | Parking options | Customer service (including promptness) | Cleanliness/sanitary condition | Quality of food | Variety of food menu | Price,0.9333
+R_6SGNNNOw5x3CoGg,Location | Parking options | Customer service (including promptness) | Cleanliness/sanitary condition | Quality of food | Variety of food menu | Price,0.9333
+R_1EsYkhz5pOYpDxl,Location | Parking options | Customer service (including promptness) | Cleanliness/sanitary condition | Quality of food | Variety of food menu | Price,0.9333
+R_7Mb34ts4jGdoUe0,Location | Parking options | Customer service (including promptness) | Cleanliness/sanitary condition | Quality of food | Variety of food menu | Price,0.9333
+R_1L77rT5G4kJ6C7D,Location | Parking options | Customer service (including promptness) | Cleanliness/sanitary condition | Quality of food | Variety of food menu | Price,0.9333
+R_3AGMr7Yauh6kZoO,Location | Parking options | Customer service (including promptness) | Cleanliness/sanitary condition | Quality of food | Variety of food menu | Price,0.9333
+R_1mgyMZBpARqUWgH,Location | Parking options | Customer service (including promptness) | Cleanliness/sanitary condition | Quality of food | Variety of food menu | Price,0.9333
+R_7OwXLOAglHFWUsx,Location | Parking options | Customer service (including promptness) | Cleanliness/sanitary condition | Quality of food | Variety of food menu | Price,0.9333
+R_3NwdWcHs2sYtTl2,Parking options | Customer service (including promptness) | Cleanliness/sanitary condition | Quality of food | Variety of food menu | Price | Location,0.9333
+R_1n3bzPYVujTkY3S,Location | Parking options | Customer service (including promptness) | Cleanliness/sanitary condition | Quality of food | Variety of food menu | Price,0.9333
+R_6f9iaSvzeUF7ICk,Location | Parking options | Customer service (including promptness) | Time to get seated | Customer service (including promptness) | Cleanliness/sanitary condition | Quality of food | Variety of food menu | Price,0.9412
+R_5tbNJgoBxUbFdlv,Location | Parking options | Reservation system | Time to get seated | Customer service (including promptness) | Cleanliness/sanitary condition | Quality of food | Variety of food menu | Price,0.9412
+R_3auiqGVpG4IAd9f,Location | Parking options | Reservation system | Time to get seated | Customer service (including promptness) | Cleanliness/sanitary condition | Quality of food | Variety of food menu | Price,0.9412
+R_70NoO5OO1oPQQSw,Location | Parking options | Reservation system | Time to get seated | Customer service (including promptness) | Cleanliness/sanitary condition | Quality of food | Variety of food menu | Price,0.9412
+R_7FxnRDv6OUJ03yr,Location | Parking options | Time to get seated | Customer service (including promptness) | Cleanliness/sanitary condition | Quality of food | Variety of food menu | Price,1
+R_7NaYn5V6bV5bATg,Location | Parking options | Time to get seated | Customer service (including promptness) | Cleanliness/sanitary condition | Quality of food | Variety of food menu | Price,1
+R_1mmf5AReq1wgWua,Location | Parking options | Time to get seated | Customer service (including promptness) | Cleanliness/sanitary condition | Quality of food | Variety of food menu | Price,1
+R_1CwDHTVwfp0TUak,Location | Parking options | Time to get seated | Customer service (including promptness) | Cleanliness/sanitary condition | Quality of food | Variety of food menu | Price,1
+R_3f11T3esSXUTP87,Location | Parking options | Customer service (including promptness) | Time to get seated | Cleanliness/sanitary condition | Variety of food menu | Quality of food | Price,1
