@@ -1,0 +1,20 @@
+response_id,set_f1_score,passed,actual_annotation,reason,threshold
+R_7lPLxv9NkxwcMg3,,False,,no_control_review_in_response,0.6
+R_5sR0DAc13qOg2qy,,False,,missing_or_invalid_control_annotation,0.6
+R_5pRW6uekJjKJGMj,,False,,missing_or_invalid_control_annotation,0.6
+R_3Io5VnbMOr9lk0G,,False,,missing_or_invalid_control_annotation,0.6
+R_5je1QHSeC5CFeev,,False,,missing_or_invalid_control_annotation,0.6
+R_5YihBpavsOhHVQm,,False,,missing_or_invalid_control_annotation,0.6
+R_11tQ6epUo1pEYxq,,False,,missing_or_invalid_control_annotation,0.6
+R_638AwKocExdBI1s,,False,,missing_or_invalid_control_annotation,0.6
+R_5mF5Kkuga77Xgdd,,False,,missing_or_invalid_control_annotation,0.6
+R_6q8OPurYtyRn52E,0.0,False,Variety of drink menu | Atmosphere,below_control_accuracy_threshold,0.6
+R_58JJPD8wjsbkRXz,0.2222,False,Price,below_control_accuracy_threshold,0.6
+R_3AYlw70S4w7sDSF,0.2222,False,Cleanliness/sanitary condition,below_control_accuracy_threshold,0.6
+R_1XgKtaipf4OzQRz,0.2222,False,Parking options,below_control_accuracy_threshold,0.6
+R_1H99I6eJgCFgupX,0.3333,False,Atmosphere | Food accommodation/customization | Customer service (including promptness) | Location,below_control_accuracy_threshold,0.6
+R_1qOrRbFiBQbnuBq,0.3636,False,Quality of food | Cleanliness/sanitary condition | Quality of food,below_control_accuracy_threshold,0.6
+R_3fpKbieX0zb43g7,0.4615,False,Location | Atmosphere | Healthiness | Quality of food | Price,below_control_accuracy_threshold,0.6
+R_7Pb57gb6bNTYXa2,0.4615,False,Location | Customer service (including promptness) | Food accommodation/customization | Food accommodation/customization | Price,below_control_accuracy_threshold,0.6
+R_31jVpE1Rl78FoWe,0.5455,False,Cleanliness/sanitary condition | Quality of food | Price,below_control_accuracy_threshold,0.6
+R_5zSeEEBMGfPvGk1,0.5882,False,Parking options | Reservation system | Customer service (including promptness) | Cleanliness/sanitary condition | Cleanliness/sanitary condition | Cleanliness/sanitary condition | Quality of food | Family friendliness | Price,below_control_accuracy_threshold,0.6

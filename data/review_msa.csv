@@ -1,37 +1,29 @@
-reviewID,sequence,acs_score
-control,"['Location', 'Parking options', 'Customer service (including promptness)', 'Cleanliness/sanitary condition', 'Quality of food', 'Variety of food menu', 'Price']",0.8715846994535519
-TiTaLIW9YfLVIwznT9yEjw,['Quality of food'],0.8055555555555555
-lJ20Z-Xqps_idKDkrhJhuA,"['Atmosphere', 'Customer service (including promptness)']",0.725
+review_id,sequence,acs_score
 -Ye2fcS1Jr1kieggVPZVkQ,['Quality of food'],0.75
-y1lM8aGTq49NFwDe3rqoLQ,['Quality of food'],0.625
-hjmr174zvhLaGTAYt7HFlQ,"['Customer service (including promptness)', 'Cleanliness/sanitary condition', 'Quality of food']",0.6964285714285714
-JBFXCDLofJ6f2R1LXRZL8g,['Customer service (including promptness)'],0.5714285714285714
-JGnrRAo9Jes26kDWUJH7DQ,"['Quality of food', 'Customer service (including promptness)']",0.6785714285714285
-lYY2opv1vhg0Bgh6qP15KQ,"['Quality of food', 'Price', 'Quality of food', 'Price', 'Quality of food']",0.7922077922077921
-YOI9YVgBEdYcTmNpB4AbpQ,"['Customer service (including promptness)', 'Quality of food']",0.6
-z3s67k5ORelHfboZXK9wUw,"['Quality of food', 'Customer service (including promptness)']",0.6428571428571428
-nV4IjpWQX8W0s1tnKkbMJA,"['Quality of food', 'Healthiness']",0.7857142857142857
-5I7ME5ApnfEmPt87Aw_nPQ,"['Quality of food', 'Healthiness']",0.6666666666666666
+TiTaLIW9YfLVIwznT9yEjw,['Quality of food'],0.84375
 FmA4PRS8yaxGxGetQUa4_w,"['Atmosphere', 'Quality of food', 'Variety of food menu', 'Quality of food', 'Customer service (including promptness)']",0.8571428571428571
-RyDue_eiTCbrsnb2S0BmNA,"['Customer service (including promptness)', 'Quality of food', 'Atmosphere']",0.7551020408163265
-p9JURLnoKzKYBOFd87Y8bg,"['Atmosphere', 'Customer service (including promptness)', 'Quality of food']",0.7959183673469388
-NWr_69z4q0I7HzHUJ4fvVA,['Quality of food'],0.7678571428571428
-qv_z53hWYkEkC5QP_GLAyA,"['Location', 'Customer service (including promptness)', 'Quality of food', 'Customer service (including promptness)']",0.9166666666666666
-J2kEn0v1L_NtE9cqHkw_dA,"['Quality of food', 'Healthiness', 'Atmosphere', 'Customer service (including promptness)']",0.6666666666666666
-GgVynHNvYizQ0_aj4HsgvA,['Cleanliness/sanitary condition'],0.8333333333333334
-pS7Rq-Cxfr4BwIwrRnwl5A,"['Customer service (including promptness)', 'Quality of food', 'Customer service (including promptness)', 'Quality of food', 'Variety of food menu']",0.7142857142857143
-kVqDrQLdQ1PjVVEIsTLUkg,"['Reservation system', 'Customer service (including promptness)']",0.7333333333333334
-sTnt45-kymn5Y1sUv556xg,"['Quality of food', 'Location', 'Customer service (including promptness)']",0.6333333333333334
-IzNHZTMCgSlY03ohM3ZBhw,"['Location', 'Quality of food']",0.75
+RyDue_eiTCbrsnb2S0BmNA,"['Customer service (including promptness)', 'Quality of food', 'Atmosphere']",0.8035714285714286
+lJ20Z-Xqps_idKDkrhJhuA,"['Atmosphere', 'Customer service (including promptness)']",0.6071428571428571
+lYY2opv1vhg0Bgh6qP15KQ,"['Quality of food', 'Price', 'Quality of food', 'Price', 'Quality of food']",0.7922077922077921
+z3s67k5ORelHfboZXK9wUw,"['Quality of food', 'Customer service (including promptness)']",0.6428571428571429
+5I7ME5ApnfEmPt87Aw_nPQ,"['Quality of food', 'Type of cuisine', 'Healthiness']",0.6666666666666666
 9xRiPdzuEJQnjoY3968iBw,['Quality of food'],0.6111111111111112
-777jGHeZgwWgtJNBVGuxDw,"['Quality of food', 'Customer service (including promptness)', 'Quality of food']",0.75
-TjF9p2xPZzbULGrQ-YEZ9A,['Customer service (including promptness)'],0.6666666666666667
 GUbAYQDzd8LRbCsQJNmLbA,"['Quality of food', 'Customer service (including promptness)']",0.7916666666666667
+GgVynHNvYizQ0_aj4HsgvA,['Cleanliness/sanitary condition'],0.8333333333333334
+JGnrRAo9Jes26kDWUJH7DQ,"['Quality of food', 'Customer service (including promptness)', 'Time to get seated']",0.6666666666666667
 UcLSNTElLt1cR-5I7_CQ0w,"['Customer service (including promptness)', 'Quality of drink', 'Quality of food']",0.8
-1JfzyhvkzM-5Z5HAPh1Vhw,"['Quality of food', 'Price']",0.7666666666666666
+p9JURLnoKzKYBOFd87Y8bg,"['Atmosphere', 'Customer service (including promptness)', 'Time to get seated', 'Quality of food']",0.75
+pS7Rq-Cxfr4BwIwrRnwl5A,"['Customer service (including promptness)', 'Quality of food', 'Customer service (including promptness)', 'Quality of food']",0.7380952380952381
+qv_z53hWYkEkC5QP_GLAyA,"['Location', 'Customer service (including promptness)', 'Quality of food', 'Customer service (including promptness)']",0.9166666666666666
 8IigYBgu8yynd8PGeUFHyg,"['Price', 'Quality of food']",0.6
-cShxIjrNlpuEAEgWyorlpw,['Quality of food'],0.675
-0pbvCdlAWj_93qilWOHvnw,"['Customer service (including promptness)', 'Cleanliness/sanitary condition', 'Quality of food']",0.8
+J2kEn0v1L_NtE9cqHkw_dA,"['Quality of food', 'Healthiness', 'Atmosphere', 'Customer service (including promptness)']",0.7333333333333334
 J532l6SKfuGRaNguAg4xmw,"['Quality of food', 'Customer service (including promptness)', 'Quality of food']",0.8571428571428571
-X4shFqRTjdsAFWRD4EkuyA,"['Quality of food', 'Customer service (including promptness)']",0.6333333333333333
+JBFXCDLofJ6f2R1LXRZL8g,"['Quality of food', 'Customer service (including promptness)']",0.6
+NWr_69z4q0I7HzHUJ4fvVA,['Quality of food'],0.8
+TjF9p2xPZzbULGrQ-YEZ9A,"['Time to get seated', 'Customer service (including promptness)']",0.6500000000000001
+YOI9YVgBEdYcTmNpB4AbpQ,"['Customer service (including promptness)', 'Quality of food']",0.7000000000000001
+cShxIjrNlpuEAEgWyorlpw,['Quality of food'],0.675
 egvfu_89QeJ-cf2NakR1pw,['Customer service (including promptness)'],0.7333333333333334
+hjmr174zvhLaGTAYt7HFlQ,"['Customer service (including promptness)', 'Cleanliness/sanitary condition', 'Quality of food', 'Customer service (including promptness)']",0.7999999999999999
+kVqDrQLdQ1PjVVEIsTLUkg,"['Reservation system', 'Customer service (including promptness)']",0.8
+nV4IjpWQX8W0s1tnKkbMJA,"['Quality of food', 'Healthiness']",0.75
